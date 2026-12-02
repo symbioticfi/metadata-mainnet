@@ -1,7 +1,10 @@
 {
   "name": "Protected ETH (ProETH)",
-  "description": "Ethereum share token of the Aegis-P2P Protected ETH vault, issued through Mellow Core Vaults.",
-  "tags": ["token", "Mellow", "Aegis-P2P"],
+  "description": "Ethereum share token of the Protected ETH vault, issued through Mellow Core Vaults.",
+  "tags": [
+    "token",
+    "Mellow"
+  ],
   "links": [
     {
       "type": "explorer",

@@ -1,0 +1,31 @@
+{
+  "name": "earnUSD",
+  "description": "Share token of the Lido Earn USD vault, built on Mellow Core Vaults.",
+  "tags": [
+    "token",
+    "lido",
+    "mellow"
+  ],
+  "links": [
+    {
+      "type": "website",
+      "name": "Lido Earn",
+      "url": "https://stake.lido.fi/earn/usd"
+    },
+    {
+      "type": "explorer",
+      "name": "Share token",
+      "url": "https://etherscan.io/address/0x4Ce1ac8F43E0E5BD7A346A98aF777bF8fbeA1981"
+    },
+    {
+      "type": "explorer",
+      "name": "Vault",
+      "url": "https://etherscan.io/address/0x014e6DA8F283C4aF65B2AA0f201438680A004452"
+    },
+    {
+      "type": "docs",
+      "name": "Lido Earn Documentation",
+      "url": "https://docs.lido.fi/earn/"
+    }
+  ]
+}

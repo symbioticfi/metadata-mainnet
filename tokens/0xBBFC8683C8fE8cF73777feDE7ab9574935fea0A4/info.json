@@ -1,0 +1,31 @@
+{
+  "name": "earnETH",
+  "description": "Share token of the Lido Earn Ether vault, built on Mellow Core Vaults.",
+  "tags": [
+    "token",
+    "lido",
+    "mellow"
+  ],
+  "links": [
+    {
+      "type": "website",
+      "name": "Lido Earn",
+      "url": "https://stake.lido.fi/earn/eth"
+    },
+    {
+      "type": "explorer",
+      "name": "Share token",
+      "url": "https://etherscan.io/address/0xBBFC8683C8fE8cF73777feDE7ab9574935fea0A4"
+    },
+    {
+      "type": "explorer",
+      "name": "Vault",
+      "url": "https://etherscan.io/address/0x6a37725ca7f4CE81c004c955f7280d5C704a249e"
+    },
+    {
+      "type": "docs",
+      "name": "Lido Earn Documentation",
+      "url": "https://docs.lido.fi/earn/"
+    }
+  ]
+}

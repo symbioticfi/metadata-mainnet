@@ -101,6 +101,18 @@
         {
           "protocol": "hinc",
           "ids": []
+        },
+        {
+          "protocol": "pro_eth",
+          "ids": []
+        },
+        {
+          "protocol": "earn_eth",
+          "ids": []
+        },
+        {
+          "protocol": "earn_usd",
+          "ids": []
         }
       ]
     }

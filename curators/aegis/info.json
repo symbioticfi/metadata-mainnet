@@ -1,0 +1,17 @@
+{
+  "name": "Aegis",
+  "description": "Aegis is an asset manager that runs market-neutral strategies with supply and backing ratio fully transparent and verifiable.",
+  "tags": ["curator"],
+  "links": [
+    {
+      "type": "website",
+      "name": "Website",
+      "url": "https://aegis.im/"
+    },
+    {
+      "type": "docs",
+      "name": "Docs",
+      "url": "https://docs.aegis.im/"
+    }
+  ]
+}

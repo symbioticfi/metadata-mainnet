@@ -1,0 +1,45 @@
+{
+  "chains": [
+    {
+      "chainId": 1,
+      "protocols": [
+        {
+          "protocol": "tokens",
+          "ids": [
+            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+          ]
+        },
+        {
+          "protocol": "morpho_vaultv2",
+          "ids": [
+            "0x69a238ae7ebeb3c53ff3b544e48b96a2142fc284"
+          ]
+        },
+        {
+          "protocol": "three_f",
+          "ids": []
+        },
+        {
+          "protocol": "merkl",
+          "ids": []
+        },
+        {
+          "protocol": "susn",
+          "ids": []
+        },
+        {
+          "protocol": "usn",
+          "ids": []
+        },
+        {
+          "protocol": "hybond",
+          "ids": []
+        },
+        {
+          "protocol": "mglo",
+          "ids": []
+        }
+      ]
+    }
+  ]
+}

@@ -8,6 +8,67 @@
           "ids": [
             "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
           ]
+        },
+        {
+          "protocol": "morpho_vaultv2",
+          "ids": [
+            "0x4ef53d2caa51c447fdfeeedee8f07fd1962c9ee6",
+            "0xd5cce260e7a755ddf0fb9cdf06443d593aaeaa13",
+            "0x7a72bcd2c3f7f7e4d6679170a0625bab15d7dda1",
+            "0x355a1c6a3f1946d4dbd7ce932492925ab9f261a7"
+          ]
+        },
+        {
+          "protocol": "three_f",
+          "ids": []
+        },
+        {
+          "protocol": "merkl",
+          "ids": []
+        },
+        {
+          "protocol": "jaaa",
+          "ids": []
+        },
+        {
+          "protocol": "jtrsy",
+          "ids": []
+        },
+        {
+          "protocol": "dejaaa",
+          "ids": []
+        },
+        {
+          "protocol": "dejtrsy",
+          "ids": []
+        },
+        {
+          "protocol": "mfone",
+          "ids": []
+        },
+        {
+          "protocol": "mglobal",
+          "ids": []
+        },
+        {
+          "protocol": "hybond",
+          "ids": []
+        },
+        {
+          "protocol": "aa_falconxusdc",
+          "ids": []
+        },
+        {
+          "protocol": "hyb",
+          "ids": []
+        },
+        {
+          "protocol": "mglo",
+          "ids": []
+        },
+        {
+          "protocol": "hinc",
+          "ids": []
         }
       ]
     }

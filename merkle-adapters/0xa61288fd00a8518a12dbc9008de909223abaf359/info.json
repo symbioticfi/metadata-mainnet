@@ -8,6 +8,56 @@
           "ids": [
             "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
           ]
+        },
+        {
+          "protocol": "morpho_vaultv2",
+          "ids": [
+            "0x04422053addbc9bb2759b248b574e3fca76bc145"
+          ]
+        },
+        {
+          "protocol": "three_f",
+          "ids": []
+        },
+        {
+          "protocol": "iris",
+          "ids": []
+        },
+        {
+          "protocol": "merkl",
+          "ids": []
+        },
+        {
+          "protocol": "jtrsy",
+          "ids": []
+        },
+        {
+          "protocol": "hyb",
+          "ids": []
+        },
+        {
+          "protocol": "jaaa",
+          "ids": []
+        },
+        {
+          "protocol": "hybond",
+          "ids": []
+        },
+        {
+          "protocol": "mglo",
+          "ids": []
+        },
+        {
+          "protocol": "mfone",
+          "ids": []
+        },
+        {
+          "protocol": "prime",
+          "ids": []
+        },
+        {
+          "protocol": "wylds",
+          "ids": []
         }
       ]
     }

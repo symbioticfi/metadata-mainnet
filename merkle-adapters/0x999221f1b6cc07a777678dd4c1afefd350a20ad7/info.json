@@ -9,7 +9,8 @@
             "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
             "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
             "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
-            "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0"
+            "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
           ]
         },
         {
@@ -29,6 +30,12 @@
           "protocol": "morpho_blue",
           "ids": [
             "0x64d65c9a2d91c36d56fbc42d69e979335320169b3df63bf92789e2c8883fcc64"
+          ]
+        },
+        {
+          "protocol": "lido_lend",
+          "ids": [
+            "0xe4af8961b4e5a779b85d8c461be1007e4b78a7933976e0a5f23121682020de29"
           ]
         },
         {
@@ -116,6 +123,14 @@
         },
         {
           "protocol": "earn_usd",
+          "ids": []
+        },
+        {
+          "protocol": "iusd",
+          "ids": []
+        },
+        {
+          "protocol": "liusd4w",
           "ids": []
         }
       ]

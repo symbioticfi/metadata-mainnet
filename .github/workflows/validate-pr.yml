@@ -41,7 +41,7 @@ jobs:
 
       - name: Validate
         if: steps.changes.outputs.exists == 'true'
-        uses: symbioticfi/metadata-validation-scripts@b7c3b5e749d686ed175d68c219c6510f4ebae82e # validator PR #87
+        uses: symbioticfi/metadata-validation-scripts@ac9b5630e27f1df1227659a3e15073c36c37eea1 # validator PR #91
         with:
           files: ${{ steps.changes.outputs.files }}
           issue: ${{ github.event.number }}

@@ -69,6 +69,14 @@
         {
           "protocol": "hinc",
           "ids": []
+        },
+        {
+          "protocol": "iusd",
+          "ids": []
+        },
+        {
+          "protocol": "liusd4w",
+          "ids": []
         }
       ]
     }
